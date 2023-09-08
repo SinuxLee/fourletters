@@ -1,0 +1,229 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "competitionStart",
+  "_objFlags": 0,
+  "_rawFiles": null,
+  "_duration": 0.94,
+  "sample": 16,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "props": {},
+    "paths": {
+      "timer": {
+        "props": {
+          "scaleX": [
+            {
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "frame": 0.625,
+              "value": 2
+            }
+          ],
+          "scaleY": [
+            {
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "frame": 0.625,
+              "value": 2
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.125,
+              "value": 0
+            },
+            {
+              "frame": 0.625,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "fourbutton": {
+        "props": {}
+      },
+      "fourbutton/top": {
+        "props": {
+          "scaleX": [
+            {
+              "frame": 0.625,
+              "value": 2
+            },
+            {
+              "frame": 0.9375,
+              "value": 1
+            }
+          ],
+          "scaleY": [
+            {
+              "frame": 0.625,
+              "value": 2
+            },
+            {
+              "frame": 0.9375,
+              "value": 1
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.625,
+              "value": 0
+            },
+            {
+              "frame": 0.9375,
+              "value": 255
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0.625,
+              "value": 360
+            },
+            {
+              "frame": 0.9375,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "fourbutton/right": {
+        "props": {
+          "scaleX": [
+            {
+              "frame": 0.625,
+              "value": 2
+            },
+            {
+              "frame": 0.9375,
+              "value": 1
+            }
+          ],
+          "scaleY": [
+            {
+              "frame": 0.625,
+              "value": 2
+            },
+            {
+              "frame": 0.9375,
+              "value": 1
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.625,
+              "value": 0
+            },
+            {
+              "frame": 0.9375,
+              "value": 255
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0.625,
+              "value": -360
+            },
+            {
+              "frame": 0.9375,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "fourbutton/left": {
+        "props": {
+          "scaleX": [
+            {
+              "frame": 0.625,
+              "value": 2
+            },
+            {
+              "frame": 0.9375,
+              "value": 1
+            }
+          ],
+          "scaleY": [
+            {
+              "frame": 0.625,
+              "value": 2
+            },
+            {
+              "frame": 0.9375,
+              "value": 1
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.625,
+              "value": 0
+            },
+            {
+              "frame": 0.9375,
+              "value": 255
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0.625,
+              "value": 360
+            },
+            {
+              "frame": 0.9375,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "fourbutton/bottom": {
+        "props": {
+          "scaleX": [
+            {
+              "frame": 0.625,
+              "value": 2
+            },
+            {
+              "frame": 0.9375,
+              "value": 1
+            }
+          ],
+          "scaleY": [
+            {
+              "frame": 0.625,
+              "value": 2
+            },
+            {
+              "frame": 0.9375,
+              "value": 1
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.625,
+              "value": 0
+            },
+            {
+              "frame": 0.9375,
+              "value": 255
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0.625,
+              "value": -360
+            },
+            {
+              "frame": 0.9375,
+              "value": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}
