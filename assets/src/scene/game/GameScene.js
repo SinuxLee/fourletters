@@ -14,12 +14,7 @@ cc.Class({
     },
     competitionView: Competition,
     gameoverView: GameOver
-    // outpos : cc.p(-1000, 0)
   },
-
-  // LIFE-CYCLE CALLBACKS:
-
-  // onLoad () {},
 
   start () {
     $.gameInfo.on($.events.GAME_OVER, evt => {
@@ -28,7 +23,6 @@ cc.Class({
   },
 
   onLoad () {
-    // cc.game.setFrameRate(60);
     this.resetCount = 10
     window.$ = require('Utils')
     window.print = console.log
@@ -69,9 +63,6 @@ cc.Class({
     }
   },
   share () {
-    // 分享
     api.share()
   }
-
-  // update (dt) {},
 })

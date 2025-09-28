@@ -1,0 +1,10 @@
+{
+    "standard": {
+        "globals": [
+            "cc",
+            "wx",
+            "$",
+            "api"
+        ]
+    }
+}

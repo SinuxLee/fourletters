@@ -15,7 +15,7 @@ module.exports = {
         wx.getStorage({
           key,
           success: function (res) {
-            res.errMsg == 'getStorage:ok' ? solve(res.data) : reject()
+            res.errMsg === 'getStorage:ok' ? solve(res.data) : reject()
           },
           fail: reject
         })
